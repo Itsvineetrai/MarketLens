@@ -1,1 +1,1 @@
-"""Tests for Bronze/Silver/Gold transformations and idempotency."""\n
+"""Tests for Bronze/Silver/Gold transformations and idempotency."""

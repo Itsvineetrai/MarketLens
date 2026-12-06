@@ -1,1 +1,1 @@
-"""Tests for ranking metrics and chronological splits."""\n
+"""Tests for ranking metrics and chronological splits."""

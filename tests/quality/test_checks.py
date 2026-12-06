@@ -1,1 +1,1 @@
-"""Tests for data-quality rules and quarantine behaviour."""\n
+"""Tests for data-quality rules and quarantine behaviour."""

@@ -1,1 +1,1 @@
-"""Tests for MerRec source schema and contract validation."""\n
+"""Tests for MerRec source schema and contract validation."""
