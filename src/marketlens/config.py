@@ -1,0 +1,1 @@
+"""Central configuration loading. Keep paths and settings environment-driven."""\n

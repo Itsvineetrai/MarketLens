@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environments and secrets
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Local data and generated artifacts
+data/raw/*
+data/bronze/*
+data/silver/*
+data/gold/*
+data/warehouse/*
+data/artifacts/*
+!data/raw/**/.gitkeep
+!data/bronze/**/.gitkeep
+!data/silver/**/.gitkeep
+!data/gold/**/.gitkeep
+!data/warehouse/**/.gitkeep
+!data/artifacts/**/.gitkeep
+artifacts/
+mlruns/
+*.duckdb
+*.db
+*.index
+*.faiss
+*.pt
+*.pth
+*.ckpt
+*.joblib
+
+# Notebooks
+.ipynb_checkpoints/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

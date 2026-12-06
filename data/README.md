@@ -1,0 +1,1 @@
+# Data Layout\n\nRaw source shards are local inputs. Bronze/Silver/Gold contain generated Parquet. Do not commit datasets or model artifacts.\n

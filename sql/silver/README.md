@@ -1,0 +1,1 @@
+# Silver SQL\n\nValidation and standardized analytical views.\n

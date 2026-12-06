@@ -1,0 +1,1 @@
+# Tests\n\nUse small deterministic fixtures. Tests must not require downloading MerRec or large model weights.\n

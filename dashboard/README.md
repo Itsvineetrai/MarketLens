@@ -1,0 +1,1 @@
+# Dashboard\n\nStreamlit presentation layer. It should consume persisted evaluation and recommendation outputs, not train models at app startup.\n

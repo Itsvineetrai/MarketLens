@@ -1,0 +1,1 @@
+# Scripts\n\nThin command-line entry points only. Core logic belongs in `src/marketlens`.\n

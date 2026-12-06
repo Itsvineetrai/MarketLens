@@ -1,0 +1,1 @@
+# Data Pipeline\n\nDocument ingestion, Bronze/Silver/Gold transformations, idempotency, partitioning, lineage and quarantine policies here.\n
